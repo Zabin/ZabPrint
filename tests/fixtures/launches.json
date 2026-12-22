@@ -1,0 +1,1268 @@
+[
+{
+"id": "82949491-5117-4e7c-8d48-10304d2868ca",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/",
+"name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+"response_mode": "normal",
+"slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
+"launch_designator": null,
+"status": {
+"id": 1,
+"name": "Go for Launch",
+"abbrev": "Go"
+},
+"last_updated": "2026-12-22T16:20:59Z",
+"net": "2026-12-22T21:00:00Z",
+"net_precision": {
+"id": 5,
+"name": "Day",
+"abbrev": "DAY"
+},
+"window_end": "2026-12-23T09:00:00Z",
+"window_start": "2026-12-22T21:00:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 193,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/193/",
+"name": "Russian Space Forces",
+"abbrev": "VKS",
+"type": {
+"id": 1,
+"name": "Government"
+}
+},
+"pad": {
+"id": 48,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/48/",
+"active": true,
+"agencies": [
+{
+"response_mode": "normal",
+"id": 163,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/163/",
+"name": "Russian Aerospace Defence Forces",
+"abbrev": "VKO",
+"type": {
+"id": 1,
+"name": "Government"
+},
+"featured": false,
+"country": [
+{
+"id": 5,
+"name": "Russia",
+"alpha_2_code": "RU",
+"alpha_3_code": "RUS",
+"nationality_name": "Russian",
+"nationality_name_composed": "Russo"
+}
+],
+"administrator": null,
+"founding_year": null,
+"launchers": "",
+"spacecraft": "",
+"parent": "Russian Federal Space Agency (ROSCOSMOS)",
+"logo": null,
+"social_logo": null
+}
+],
+"name": "Unknown Pad",
+"info_url": null,
+"wiki_url": "https://en.wikipedia.org/wiki/Plesetsk_Cosmodrome",
+"map_url": "https://www.google.com/maps?q=62.925556,40.577778",
+"latitude": 62.925556,
+"longitude": 40.577778,
+"country": {
+"id": 5,
+"name": "Russia",
+"alpha_2_code": "RU",
+"alpha_3_code": "RUS",
+"nationality_name": "Russian",
+"nationality_name_composed": "Russo"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_48_20200803143459.jpg",
+"total_launch_count": 0,
+"orbital_launch_attempt_count": 0,
+"fastest_turnaround": null,
+"location": {
+"response_mode": "normal",
+"id": 6,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/6/",
+"name": "Plesetsk Cosmodrome, Russian Federation",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 5,
+"name": "Russia",
+"alpha_2_code": "RU",
+"alpha_3_code": "RUS",
+"nationality_name": "Russian",
+"nationality_name_composed": "Russo"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_6_20200803142434.jpg",
+"longitude": 40.577778,
+"latitude": 62.925556,
+"timezone_name": "Europe/Moscow",
+"total_launch_count": 1691,
+"total_landing_count": 0
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7475,
+"location_launch_attempt_count": 1692,
+"pad_launch_attempt_count": 1,
+"agency_launch_attempt_count": 161,
+"orbital_launch_attempt_count_year": 302,
+"location_launch_attempt_count_year": 12,
+"pad_launch_attempt_count_year": 1,
+"agency_launch_attempt_count_year": 9
+},
+{
+"id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
+"name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+"response_mode": "normal",
+"slug": "electron-loxd-loaded-loxsat-1",
+"launch_designator": null,
+"status": {
+"id": 1,
+"name": "Go for Launch",
+"abbrev": "Go"
+},
+"last_updated": "2026-12-21T01:24:36Z",
+"net": "2026-12-23T01:45:00Z",
+"net_precision": {
+"id": 1,
+"name": "Minute",
+"abbrev": "MIN"
+},
+"window_end": "2026-12-23T01:45:00Z",
+"window_start": "2026-12-23T01:45:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 147,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+"name": "Rocket Lab",
+"abbrev": "RL",
+"type": {
+"id": 3,
+"name": "Commercial"
+}
+},
+"pad": {
+"id": 210,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/210/",
+"active": true,
+"agencies": [],
+"name": "Unknown Pad",
+"info_url": null,
+"wiki_url": null,
+"map_url": null,
+"latitude": -39.260881,
+"longitude": 177.865826,
+"country": {
+"id": 51,
+"name": "New Zealand",
+"alpha_2_code": "NZ",
+"alpha_3_code": "NZL",
+"nationality_name": "Kiwi",
+"nationality_name_composed": "Kiwi"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_210_20230819165718.jpg",
+"total_launch_count": 0,
+"orbital_launch_attempt_count": 0,
+"fastest_turnaround": null,
+"location": {
+"response_mode": "normal",
+"id": 10,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/10/",
+"name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 51,
+"name": "New Zealand",
+"alpha_2_code": "NZ",
+"alpha_3_code": "NZL",
+"nationality_name": "Kiwi",
+"nationality_name_composed": "Kiwi"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_10_20200803142509.jpg",
+"longitude": 177.86586,
+"latitude": -39.26085,
+"timezone_name": "Pacific/Auckland",
+"total_launch_count": 89,
+"total_landing_count": 17
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7476,
+"location_launch_attempt_count": 90,
+"pad_launch_attempt_count": 1,
+"agency_launch_attempt_count": 104,
+"orbital_launch_attempt_count_year": 303,
+"location_launch_attempt_count_year": 21,
+"pad_launch_attempt_count_year": 1,
+"agency_launch_attempt_count_year": 25
+},
+{
+"id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+"name": "Falcon 9 Block 5 | Starlink Group 15-21",
+"response_mode": "normal",
+"slug": "falcon-9-block-5-starlink-group-15-21",
+"launch_designator": null,
+"status": {
+"id": 1,
+"name": "Go for Launch",
+"abbrev": "Go"
+},
+"last_updated": "2026-12-22T15:42:26Z",
+"net": "2026-12-23T20:02:00Z",
+"net_precision": {
+"id": 1,
+"name": "Minute",
+"abbrev": "MIN"
+},
+"window_end": "2026-12-24T00:02:00Z",
+"window_start": "2026-12-23T20:02:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 121,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+"name": "SpaceX",
+"abbrev": "SpX",
+"type": {
+"id": 3,
+"name": "Commercial"
+}
+},
+"pad": {
+"id": 16,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/16/",
+"active": true,
+"agencies": [],
+"name": "Space Launch Complex 4E",
+"info_url": null,
+"wiki_url": "https://en.wikipedia.org/wiki/Vandenberg_Space_Launch_Complex_4#SLC-4E",
+"map_url": "https://www.google.com/maps?q=34.632,-120.611",
+"latitude": 34.632,
+"longitude": -120.611,
+"country": {
+"id": 2,
+"name": "United States of America",
+"alpha_2_code": "US",
+"alpha_3_code": "USA",
+"nationality_name": "American",
+"nationality_name_composed": "Americano"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_16_20200803143532.jpg",
+"total_launch_count": 317,
+"orbital_launch_attempt_count": 317,
+"fastest_turnaround": "P1DT8H3M21S",
+"location": {
+"response_mode": "normal",
+"id": 11,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+"name": "Vandenberg SFB, CA, USA",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 2,
+"name": "United States of America",
+"alpha_2_code": "US",
+"alpha_3_code": "USA",
+"nationality_name": "American",
+"nationality_name_composed": "Americano"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_11_20200803142416.jpg",
+"longitude": -120.52023,
+"latitude": 34.75133,
+"timezone_name": "America/Los_Angeles",
+"total_launch_count": 933,
+"total_landing_count": 40
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7477,
+"location_launch_attempt_count": 934,
+"pad_launch_attempt_count": 318,
+"agency_launch_attempt_count": 760,
+"orbital_launch_attempt_count_year": 304,
+"location_launch_attempt_count_year": 82,
+"pad_launch_attempt_count_year": 80,
+"agency_launch_attempt_count_year": 141
+},
+{
+"id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+"name": "Long March 2C | Unknown Payload",
+"response_mode": "normal",
+"slug": "long-march-2c-unknown-payload",
+"launch_designator": null,
+"status": {
+"id": 1,
+"name": "Go for Launch",
+"abbrev": "Go"
+},
+"last_updated": "2026-12-17T19:06:47Z",
+"net": "2026-12-24T14:25:00Z",
+"net_precision": {
+"id": 2,
+"name": "Hour",
+"abbrev": "HR"
+},
+"window_end": "2026-12-24T14:46:00Z",
+"window_start": "2026-12-24T14:21:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 88,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/88/",
+"name": "China Aerospace Science and Technology Corporation",
+"abbrev": "CASC",
+"type": {
+"id": 1,
+"name": "Government"
+}
+},
+"pad": {
+"id": 66,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/66/",
+"active": true,
+"agencies": [
+{
+"response_mode": "normal",
+"id": 17,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/17/",
+"name": "China National Space Administration",
+"abbrev": "CNSA",
+"type": {
+"id": 1,
+"name": "Government"
+},
+"featured": true,
+"country": [
+{
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+}
+],
+"administrator": "Administrator: Tang Dengjie",
+"founding_year": 1993,
+"launchers": "",
+"spacecraft": "Shenzhou",
+"parent": null,
+"logo": {
+"id": 125,
+"name": "[AUTO] China National Space Administration - logo",
+"image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520national2520space2520administration_logo_20190207032431.png",
+"thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184936.png",
+"credit": null,
+"license": {
+"id": 1,
+"name": "Unknown",
+"priority": 9,
+"link": null
+},
+"single_use": true,
+"variants": []
+},
+"social_logo": {
+"id": 51,
+"name": "CNSA social logo",
+"image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cnsa_social_log_image_20260504180043.jpg",
+"thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cnsa_social_log_image_thumbnail_20260504180043.jpeg",
+"credit": "CNSA",
+"license": {
+"id": 1,
+"name": "Unknown",
+"priority": 9,
+"link": null
+},
+"single_use": true,
+"variants": []
+}
+}
+],
+"name": "Launch Complex 3 (LC-3/LA-1)",
+"info_url": null,
+"wiki_url": "https://en.wikipedia.org/wiki/Xichang_Satellite_Launch_Center",
+"map_url": "https://www.google.com/maps?q=28.247059,102.029008",
+"latitude": 28.247059,
+"longitude": 102.029008,
+"country": {
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_66_20200803143611.jpg",
+"total_launch_count": 110,
+"orbital_launch_attempt_count": 110,
+"fastest_turnaround": "P13DT6H21M",
+"location": {
+"response_mode": "normal",
+"id": 16,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/16/",
+"name": "Xichang Satellite Launch Center, People's Republic of China",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_16_20200803142513.jpg",
+"longitude": 102.026556,
+"latitude": 28.246017,
+"timezone_name": "Asia/Shanghai",
+"total_launch_count": 244,
+"total_landing_count": 0
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7478,
+"location_launch_attempt_count": 245,
+"pad_launch_attempt_count": 111,
+"agency_launch_attempt_count": 636,
+"orbital_launch_attempt_count_year": 305,
+"location_launch_attempt_count_year": 9,
+"pad_launch_attempt_count_year": 6,
+"agency_launch_attempt_count_year": 66
+},
+{
+"id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
+"name": "Electron | BlackSky Gen-3 7",
+"response_mode": "normal",
+"slug": "electron-blacksky-gen-3-7",
+"launch_designator": null,
+"status": {
+"id": 8,
+"name": "To Be Confirmed",
+"abbrev": "TBC"
+},
+"last_updated": "2026-12-22T03:01:44Z",
+"net": "2026-12-26T05:15:00Z",
+"net_precision": {
+"id": 2,
+"name": "Hour",
+"abbrev": "HR"
+},
+"window_end": "2026-12-26T15:00:00Z",
+"window_start": "2026-12-26T05:15:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 147,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/147/",
+"name": "Rocket Lab",
+"abbrev": "RL",
+"type": {
+"id": 3,
+"name": "Commercial"
+}
+},
+"pad": {
+"id": 210,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/210/",
+"active": true,
+"agencies": [],
+"name": "Unknown Pad",
+"info_url": null,
+"wiki_url": null,
+"map_url": null,
+"latitude": -39.260881,
+"longitude": 177.865826,
+"country": {
+"id": 51,
+"name": "New Zealand",
+"alpha_2_code": "NZ",
+"alpha_3_code": "NZL",
+"nationality_name": "Kiwi",
+"nationality_name_composed": "Kiwi"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_210_20230819165718.jpg",
+"total_launch_count": 0,
+"orbital_launch_attempt_count": 0,
+"fastest_turnaround": null,
+"location": {
+"response_mode": "normal",
+"id": 10,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/10/",
+"name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 51,
+"name": "New Zealand",
+"alpha_2_code": "NZ",
+"alpha_3_code": "NZL",
+"nationality_name": "Kiwi",
+"nationality_name_composed": "Kiwi"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_10_20200803142509.jpg",
+"longitude": 177.86586,
+"latitude": -39.26085,
+"timezone_name": "Pacific/Auckland",
+"total_launch_count": 89,
+"total_landing_count": 17
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7479,
+"location_launch_attempt_count": 91,
+"pad_launch_attempt_count": 2,
+"agency_launch_attempt_count": 105,
+"orbital_launch_attempt_count_year": 306,
+"location_launch_attempt_count_year": 22,
+"pad_launch_attempt_count_year": 2,
+"agency_launch_attempt_count_year": 26
+},
+{
+"id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+"name": "Long March 4B | Unknown Payload",
+"response_mode": "normal",
+"slug": "long-march-4b-unknown-payload",
+"launch_designator": null,
+"status": {
+"id": 1,
+"name": "Go for Launch",
+"abbrev": "Go"
+},
+"last_updated": "2026-12-19T10:26:05Z",
+"net": "2026-12-26T11:40:00Z",
+"net_precision": {
+"id": 2,
+"name": "Hour",
+"abbrev": "HR"
+},
+"window_end": "2026-12-26T11:54:00Z",
+"window_start": "2026-12-26T11:32:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 88,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/88/",
+"name": "China Aerospace Science and Technology Corporation",
+"abbrev": "CASC",
+"type": {
+"id": 1,
+"name": "Government"
+}
+},
+"pad": {
+"id": 22,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/22/",
+"active": true,
+"agencies": [],
+"name": "Launch Area 94 (SLS-2 / 603)",
+"info_url": null,
+"wiki_url": "https://en.wikipedia.org/wiki/Jiuquan_Launch_Area_4",
+"map_url": "https://www.google.com/maps?q=40.960482,100.298059",
+"latitude": 40.960482,
+"longitude": 100.298059,
+"country": {
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_22_20200803143437.jpg",
+"total_launch_count": 141,
+"orbital_launch_attempt_count": 141,
+"fastest_turnaround": "P10DT18H22M",
+"location": {
+"response_mode": "normal",
+"id": 17,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/17/",
+"name": "Jiuquan Satellite Launch Center, People's Republic of China",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_17_20200803142429.jpg",
+"longitude": 100.291111,
+"latitude": 40.958056,
+"timezone_name": "Asia/Shanghai",
+"total_launch_count": 307,
+"total_landing_count": 3
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7481,
+"location_launch_attempt_count": 308,
+"pad_launch_attempt_count": 142,
+"agency_launch_attempt_count": 637,
+"orbital_launch_attempt_count_year": 308,
+"location_launch_attempt_count_year": 35,
+"pad_launch_attempt_count_year": 10,
+"agency_launch_attempt_count_year": 67
+},
+{
+"id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+"name": "Smart Dragon 3 | Geely Constellation Group 07?",
+"response_mode": "normal",
+"slug": "smart-dragon-3-geely-constellation-group-07",
+"launch_designator": null,
+"status": {
+"id": 1,
+"name": "Go for Launch",
+"abbrev": "Go"
+},
+"last_updated": "2026-12-22T05:14:11Z",
+"net": "2026-12-27T00:50:00Z",
+"net_precision": {
+"id": 2,
+"name": "Hour",
+"abbrev": "HR"
+},
+"window_end": "2026-12-27T01:02:00Z",
+"window_start": "2026-12-27T00:41:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 272,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/272/",
+"name": "China Rocket Co. Ltd.",
+"abbrev": "CHNR",
+"type": {
+"id": 3,
+"name": "Commercial"
+}
+},
+"pad": {
+"id": 89,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/89/",
+"active": true,
+"agencies": [
+{
+"response_mode": "normal",
+"id": 88,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/88/",
+"name": "China Aerospace Science and Technology Corporation",
+"abbrev": "CASC",
+"type": {
+"id": 1,
+"name": "Government"
+},
+"featured": true,
+"country": [
+{
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+}
+],
+"administrator": "Chairman & President: Lei Fanpei",
+"founding_year": 1999,
+"launchers": "Long March",
+"spacecraft": "",
+"parent": null,
+"logo": {
+"id": 124,
+"name": "[AUTO] China Aerospace Science and Technology Corporation - logo",
+"image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
+"thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184933.png",
+"credit": null,
+"license": {
+"id": 1,
+"name": "Unknown",
+"priority": 9,
+"link": null
+},
+"single_use": true,
+"variants": []
+},
+"social_logo": {
+"id": 50,
+"name": "[AUTO] China Aerospace Science and Technology Corporation - social_logo",
+"image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png",
+"thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305184746.png",
+"credit": null,
+"license": {
+"id": 1,
+"name": "Unknown",
+"priority": 9,
+"link": null
+},
+"single_use": true,
+"variants": []
+}
+}
+],
+"name": "Haiyang offshore launch location",
+"info_url": null,
+"wiki_url": null,
+"map_url": "https://www.google.com/maps?q=36.631333,121.198361",
+"latitude": 36.631333,
+"longitude": 121.198361,
+"country": {
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_89_20200803143242.jpg",
+"total_launch_count": 10,
+"orbital_launch_attempt_count": 10,
+"fastest_turnaround": "P25DT21H9M",
+"location": {
+"response_mode": "normal",
+"id": 185,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/185/",
+"name": "Haiyang Oriental Spaceport",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_haiyang_oriental_spaceport_20251128181322.jpg",
+"longitude": 121.235103,
+"latitude": 36.676794,
+"timezone_name": "Asia/Shanghai",
+"total_launch_count": 31,
+"total_landing_count": 0
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7482,
+"location_launch_attempt_count": 32,
+"pad_launch_attempt_count": 11,
+"agency_launch_attempt_count": 14,
+"orbital_launch_attempt_count_year": 309,
+"location_launch_attempt_count_year": 11,
+"pad_launch_attempt_count_year": 3,
+"agency_launch_attempt_count_year": 5
+},
+{
+"id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
+"name": "Falcon 9 Block 5 | USSF-494",
+"response_mode": "normal",
+"slug": "falcon-9-block-5-ussf-494",
+"launch_designator": null,
+"status": {
+"id": 1,
+"name": "Go for Launch",
+"abbrev": "Go"
+},
+"last_updated": "2026-12-19T23:48:02Z",
+"net": "2026-12-28T01:48:00Z",
+"net_precision": {
+"id": 1,
+"name": "Minute",
+"abbrev": "MIN"
+},
+"window_end": "2026-12-28T05:48:00Z",
+"window_start": "2026-12-28T01:48:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 121,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+"name": "SpaceX",
+"abbrev": "SpX",
+"type": {
+"id": 3,
+"name": "Commercial"
+}
+},
+"pad": {
+"id": 16,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/16/",
+"active": true,
+"agencies": [],
+"name": "Space Launch Complex 4E",
+"info_url": null,
+"wiki_url": "https://en.wikipedia.org/wiki/Vandenberg_Space_Launch_Complex_4#SLC-4E",
+"map_url": "https://www.google.com/maps?q=34.632,-120.611",
+"latitude": 34.632,
+"longitude": -120.611,
+"country": {
+"id": 2,
+"name": "United States of America",
+"alpha_2_code": "US",
+"alpha_3_code": "USA",
+"nationality_name": "American",
+"nationality_name_composed": "Americano"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_16_20200803143532.jpg",
+"total_launch_count": 317,
+"orbital_launch_attempt_count": 317,
+"fastest_turnaround": "P1DT8H3M21S",
+"location": {
+"response_mode": "normal",
+"id": 11,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+"name": "Vandenberg SFB, CA, USA",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 2,
+"name": "United States of America",
+"alpha_2_code": "US",
+"alpha_3_code": "USA",
+"nationality_name": "American",
+"nationality_name_composed": "Americano"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_11_20200803142416.jpg",
+"longitude": -120.52023,
+"latitude": 34.75133,
+"timezone_name": "America/Los_Angeles",
+"total_launch_count": 933,
+"total_landing_count": 40
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7483,
+"location_launch_attempt_count": 935,
+"pad_launch_attempt_count": 319,
+"agency_launch_attempt_count": 761,
+"orbital_launch_attempt_count_year": 310,
+"location_launch_attempt_count_year": 83,
+"pad_launch_attempt_count_year": 81,
+"agency_launch_attempt_count_year": 142
+},
+{
+"id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/",
+"name": "Long March 12 | SatNet LEO Group TBD?",
+"response_mode": "normal",
+"slug": "long-march-12-satnet-leo-group-tbd",
+"launch_designator": null,
+"status": {
+"id": 8,
+"name": "To Be Confirmed",
+"abbrev": "TBC"
+},
+"last_updated": "2026-12-17T19:07:02Z",
+"net": "2026-12-28T20:00:00Z",
+"net_precision": {
+"id": 2,
+"name": "Hour",
+"abbrev": "HR"
+},
+"window_end": "2026-12-28T23:00:00Z",
+"window_start": "2026-12-28T20:00:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 88,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/88/",
+"name": "China Aerospace Science and Technology Corporation",
+"abbrev": "CASC",
+"type": {
+"id": 1,
+"name": "Government"
+}
+},
+"pad": {
+"id": 219,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/219/",
+"active": true,
+"agencies": [],
+"name": "Commercial LC-2",
+"info_url": null,
+"wiki_url": "https://en.wikipedia.org/wiki/Wenchang_Commercial_Space_Launch_Site",
+"map_url": "https://www.google.com/maps?q=19.59755,110.936481",
+"latitude": 19.59755,
+"longitude": 110.936481,
+"country": {
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_commercial_lc-2_20231225074048.jpg",
+"total_launch_count": 12,
+"orbital_launch_attempt_count": 12,
+"fastest_turnaround": "P22DT18H55M",
+"location": {
+"response_mode": "normal",
+"id": 8,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/8/",
+"name": "Wenchang Space Launch Site, People's Republic of China",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 6,
+"name": "China",
+"alpha_2_code": "CN",
+"alpha_3_code": "CHN",
+"nationality_name": "Chinese",
+"nationality_name_composed": "Sino"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_8_20200803142445.jpg",
+"longitude": 110.951133,
+"latitude": 19.614492,
+"timezone_name": "Asia/Shanghai",
+"total_launch_count": 80,
+"total_landing_count": 0
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7484,
+"location_launch_attempt_count": 81,
+"pad_launch_attempt_count": 13,
+"agency_launch_attempt_count": 638,
+"orbital_launch_attempt_count_year": 311,
+"location_launch_attempt_count_year": 26,
+"pad_launch_attempt_count_year": 9,
+"agency_launch_attempt_count_year": 68
+},
+{
+"id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+"url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+"name": "Falcon 9 Block 5 | Starlink Group 15-19",
+"response_mode": "normal",
+"slug": "falcon-9-block-5-starlink-group-15-19",
+"launch_designator": null,
+"status": {
+"id": 1,
+"name": "Go for Launch",
+"abbrev": "Go"
+},
+"last_updated": "2026-12-20T17:22:33Z",
+"net": "2026-12-30T18:21:00Z",
+"net_precision": {
+"id": 1,
+"name": "Minute",
+"abbrev": "MIN"
+},
+"window_end": "2026-12-30T22:21:00Z",
+"window_start": "2026-12-30T18:21:00Z",
+"probability": null,
+"weather_concerns": null,
+"failreason": "",
+"hashtag": null,
+"launch_service_provider": {
+"response_mode": "list",
+"id": 121,
+"url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+"name": "SpaceX",
+"abbrev": "SpX",
+"type": {
+"id": 3,
+"name": "Commercial"
+}
+},
+"pad": {
+"id": 16,
+"url": "https://ll.thespacedevs.com/2.3.0/pads/16/",
+"active": true,
+"agencies": [],
+"name": "Space Launch Complex 4E",
+"info_url": null,
+"wiki_url": "https://en.wikipedia.org/wiki/Vandenberg_Space_Launch_Complex_4#SLC-4E",
+"map_url": "https://www.google.com/maps?q=34.632,-120.611",
+"latitude": 34.632,
+"longitude": -120.611,
+"country": {
+"id": 2,
+"name": "United States of America",
+"alpha_2_code": "US",
+"alpha_3_code": "USA",
+"nationality_name": "American",
+"nationality_name_composed": "Americano"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_16_20200803143532.jpg",
+"total_launch_count": 317,
+"orbital_launch_attempt_count": 317,
+"fastest_turnaround": "P1DT8H3M21S",
+"location": {
+"response_mode": "normal",
+"id": 11,
+"url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+"name": "Vandenberg SFB, CA, USA",
+"celestial_body": {
+"response_mode": "normal",
+"id": 1,
+"name": "Earth",
+"type": {
+"id": 1,
+"name": "Planet"
+},
+"diameter": 12742000.0,
+"mass": 5.972168e+24,
+"gravity": 9.80655,
+"length_of_day": "1 00:00:00",
+"atmosphere": true,
+"wiki_url": "https://en.wikipedia.org/wiki/Earth",
+"total_attempted_launches": 7699,
+"successful_launches": 7140,
+"failed_launches": 559,
+"total_attempted_landings": 1403,
+"successful_landings": 1353,
+"failed_landings": 50
+},
+"active": true,
+"country": {
+"id": 2,
+"name": "United States of America",
+"alpha_2_code": "US",
+"alpha_3_code": "USA",
+"nationality_name": "American",
+"nationality_name_composed": "Americano"
+},
+"map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_11_20200803142416.jpg",
+"longitude": -120.52023,
+"latitude": 34.75133,
+"timezone_name": "America/Los_Angeles",
+"total_launch_count": 933,
+"total_landing_count": 40
+}
+},
+"webcast_live": false,
+"orbital_launch_attempt_count": 7485,
+"location_launch_attempt_count": 936,
+"pad_launch_attempt_count": 320,
+"agency_launch_attempt_count": 762,
+"orbital_launch_attempt_count_year": 312,
+"location_launch_attempt_count_year": 84,
+"pad_launch_attempt_count_year": 82,
+"agency_launch_attempt_count_year": 143
+}
+]

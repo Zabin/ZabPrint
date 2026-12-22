@@ -1,0 +1,71 @@
+[
+{
+"id": "414220632103121150202612220503_fea1-1313",
+"type": "Feature",
+"geometry": null,
+"properties": {
+"alert_code": "SPS",
+"alert_type": "statement",
+"alert_name_en": "special weather statement",
+"alert_short_name_en": "Special weather",
+"publication_datetime": "2026-12-22T11:51:33.005Z",
+"expiration_datetime": "2026-12-23T03:51:33.005Z",
+"validity_datetime": "2026-12-22T19:00:00.000Z",
+"event_end_datetime": "2026-12-23T10:00:00.000Z",
+"alert_text_en": "Freezing rain possible this afternoon and tonight.\n\nWhat:\nFreezing rain creating icy conditions.\nMinor ice accretion possible.\n\nWhen:\nBeginning this afternoon or early this evening and ending tonight.\n\nAdditional information:\nFreezing rain will move out of the regions along the Lake Superior shore this evening, but could last over other areas until early Wednesday morning. \n\nThere remains some uncertainty regarding the duration and extent of the freezing rain. Freezing rain warnings may be issued as the event draws nearer.\n\nSurfaces such as highways, roads, walkways and parking lots may become",
+"risk_colour_en": null,
+"confidence_en": null,
+"impact_en": null,
+"feature_name_en": "Agawa - Lake Superior Park",
+"province": "ON",
+"status_en": "issued",
+"feature_id": "fea1-1313"
+}
+},
+{
+"id": "2202485081098085432202612210503_fea1-1293",
+"type": "Feature",
+"geometry": null,
+"properties": {
+"alert_code": "WSV",
+"alert_type": "watch",
+"alert_name_en": "winter storm watch",
+"alert_short_name_en": "Winter storm",
+"publication_datetime": "2026-12-22T10:23:29.317Z",
+"expiration_datetime": "2026-12-23T02:23:29.317Z",
+"validity_datetime": "2026-12-23T13:00:00.000Z",
+"event_end_datetime": "2026-12-25T06:00:00.000Z",
+"alert_text_en": "A winter storm is expected to begin on Wednesday.\n\nWhat:\nSnow, heavy at times, with total amounts of 15 to 30 cm possible.\nReduced visibility in heavy snow and local blowing snow.\nRisk of freezing rain.\n\nWhen:\nBeginning Wednesday morning and continuing into Thursday night.\n\nAdditional information:\nThere is still uncertainty in the track of the system, which could result in the areas west of a line from Dryden to Pickle Lake receiving lower snowfall amounts.  Areas near Lake Nipigon may see snow mixed with ice pellets or freezing rain, which could reduce snowfall amounts.\n\nRoads and walkways ma",
+"risk_colour_en": "yellow",
+"confidence_en": "High",
+"impact_en": "Moderate",
+"feature_name_en": "Armstrong - Auden - Wabakimi Park",
+"province": "ON",
+"status_en": "continued",
+"feature_id": "fea1-1293"
+}
+},
+{
+"id": "1811591411876351111202612200501_fea1-1584",
+"type": "Feature",
+"geometry": null,
+"properties": {
+"alert_code": "WSW",
+"alert_type": "warning",
+"alert_name_en": "winter storm warning",
+"alert_short_name_en": "Winter storm",
+"publication_datetime": "2026-12-22T04:16:34.183Z",
+"expiration_datetime": "2026-12-22T20:16:34.183Z",
+"validity_datetime": "2026-12-22T04:00:00.000Z",
+"event_end_datetime": "2026-12-22T21:00:00.000Z",
+"alert_text_en": "Hazardous winter conditions are expected due to:\n- Snow\n- Blowing snow\n\nTravel will likely be very hazardous. Visibility will likely be suddenly reduced to near-zero at times. Road closures are possible.\n\nPrepare for disruptions to transportation, services and utilities.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to SKstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using #SKStorm.",
+"risk_colour_en": "orange",
+"confidence_en": null,
+"impact_en": null,
+"feature_name_en": "City of Moose Jaw",
+"province": "SK",
+"status_en": "ended",
+"feature_id": "fea1-1584"
+}
+}
+]

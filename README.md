@@ -1,41 +1,81 @@
 # ZabPrint
 
-Daily report for an 80mm thermal printer (576 px wide) on a Raspberry Pi.
+Prints a daily report on an 80 mm thermal printer from a Raspberry Pi: weather,
+alerts, news, launches, ISS passes, aurora forecast, a puzzle and more. A full
+report is about 70 cm of paper.
 
-Each section lives in its own `modules/<name>.py` and exposes `render(printer)`.
-The central `print_daily.py` calls them in order. Failures are caught and the
-exception text is printed in place of the section, so a single broken feed
-never aborts the report.
+Errors never go on the paper. A section that fails is left out and named in one
+line at the bottom; the details go to `out/report.log`.
 
-## Setup
+## Set up
 
-```
-pip install -r requirements.txt
-```
-
-Edit the printer constants at the top of `print_daily.py`
-(`PRINTER_KIND`, `USB_VENDOR_ID`, etc.).
-
-For conjunctions, edit `SPACETRACK_USER` / `SPACETRACK_PASS` in
-`modules/conjunctions.py`.
-
-## Usage
+Needs Python 3.9 or newer.
 
 ```
-python print_daily.py                       # live print
-python print_daily.py --dry-run             # write out/daily-YYYY-MM-DD.bin
-python print_daily.py --only weather_ottawa # run a subset
-python -m modules.weather_ottawa            # render one module to out/
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+cp config.example.ini config.ini      # then edit: printer, location, sections
 ```
 
-## Modules
+For a USB printer, find its ID with `lsusb` and put it in `config.ini`. If you
+get "Access denied", let your user use it (with your own printer's ID), then
+unplug it and plug it back in:
 
-News: `global_news`, `military_news`, `space_news`, `hacker_news`
-Weather/local: `weather_ottawa`, `weather_alerts`, `emergency_alerts`,
-`air_quality`, `transit_alerts`, `gas_prices`, `earthquakes`
-Space: `launches`, `conjunctions`, `iss_passes`, `aurora_kp`
-Markets: `markets`
-Astronomy: `astronomy`
-Trivia: `this_day_history`
-Puzzles: `puzzles` (rotates Sudoku / Word Search / Mini Crossword /
-Maze + Cryptogram by weekday)
+```
+echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="0416", ATTRS{idProduct}=="5011", MODE="0666"' \
+  | sudo tee /etc/udev/rules.d/99-printer.rules
+sudo udevadm control --reload
+```
+
+## Use
+
+Run these in order the first time. Only the last two use paper.
+
+```
+.venv/bin/python print_daily.py --check          # try every feed
+.venv/bin/python print_daily.py --dry-run        # picture of the report: out/report.png
+.venv/bin/python print_daily.py --test-printer   # 10 cm test page
+.venv/bin/python print_daily.py                  # print the report
+```
+
+`--only weather,iss` limits any of these to some sections. If pictures print as
+garbage or stripes, change `image_mode` in `config.ini`.
+
+To print every morning at 7, run `crontab -e` and add:
+
+```
+0 7 * * * /home/pi/ZabPrint/.venv/bin/python /home/pi/ZabPrint/print_daily.py
+```
+
+## Sections
+
+| Name | Source |
+|---|---|
+| `weather` | Open-Meteo |
+| `weather_alerts`, `air_quality` | Environment Canada |
+| `transit` | OC Transpo |
+| `world_news` | BBC |
+| `defense_news` | Defense News, then Breaking Defense |
+| `space_news` | Spaceflight Now, then SpaceNews |
+| `hacker_news` | Hacker News |
+| `launches` | The Space Devs |
+| `iss` | NASA trajectory file |
+| `aurora` | NOAA SWPC |
+| `earthquakes` | USGS |
+| `on_this_day` | Wikipedia |
+| `astronomy`, `puzzle` | computed on the Pi |
+
+None of them needs an account or key.
+
+To add one, create `zabprint/sections/<name>.py` with `TITLE`, `fetch(cfg)` and
+`build(page, data, now, cfg)`, and list it in `zabprint/sections/__init__.py`
+and `config.example.ini`.
+
+## Tests
+
+```
+.venv/bin/pip install pytest
+.venv/bin/python -m pytest
+```
+
+They run offline on recorded feed responses. `tests/record.py` records new ones.
