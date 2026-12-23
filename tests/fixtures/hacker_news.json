@@ -1,0 +1,52 @@
+[
+{
+"by": "notfried",
+"descendants": 44,
+"id": 51008586,
+"score": 206,
+"time": 1797955089,
+"title": "Mistral Discovery: Frontier AI in the hands of scientists",
+"type": "story",
+"url": "https://mistral.ai/news/mistral-discovery/"
+},
+{
+"by": "Topfi",
+"descendants": 72,
+"id": 51006911,
+"score": 269,
+"time": 1797948505,
+"title": "Endometriosis: A Cancer-Like Phenomenon",
+"type": "story",
+"url": "https://www.intechopen.com/chapters/1241764"
+},
+{
+"by": "hoodied",
+"descendants": 421,
+"id": 51002442,
+"score": 1393,
+"time": 1797919514,
+"title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+"type": "story",
+"url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+},
+{
+"by": "jgoyvaerts",
+"descendants": 305,
+"id": 51006486,
+"score": 423,
+"time": 1797946706,
+"title": "Linux on Apple Silicon M1-M6",
+"type": "story",
+"url": "https://aurorasilicon.org/"
+},
+{
+"by": "n03dic0de3",
+"descendants": 148,
+"id": 51005157,
+"score": 285,
+"time": 1797939366,
+"title": "Bosch launches official heat pump APIs for local and remote access",
+"type": "story",
+"url": "https://developer.bosch-homecomfortgroup.com/"
+}
+]

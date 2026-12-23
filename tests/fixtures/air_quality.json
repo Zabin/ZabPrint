@@ -1,0 +1,25 @@
+[
+{
+"type": "Feature",
+"id": "AQ_OBS-FEVNT-20261222160000",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-75.6769444444444,
+45.4344444444445
+]
+},
+"properties": {
+"id": "AQ_OBS-FEVNT-20261222160000",
+"aqhi_type": "AQHI-Observation",
+"observation_type": "amendment",
+"location_name_en": "Ottawa",
+"location_id": "FEVNT",
+"observation_datetime": "2026-12-22T16:00:00Z",
+"observation_datetime_text_en": "11:00 AM EST Tuesday 22 December 2026",
+"aqhi": 1.63,
+"special_notes_en": "",
+"latest": true
+}
+}
+]

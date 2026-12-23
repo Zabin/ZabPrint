@@ -1,144 +1,109 @@
-"""Central daily report script. Imports every module under modules/ and
-calls render(printer) in a fixed order.
+#!/usr/bin/env python3
+"""Print the daily report.
 
-Usage:
-  python print_daily.py              # live print
-  python print_daily.py --dry-run    # write out/daily-YYYY-MM-DD.bin instead
-  python print_daily.py --only weather_ottawa,launches
+  python print_daily.py                 print it
+  python print_daily.py --dry-run       save a picture in out/, print nothing
+  python print_daily.py --check         try every feed and list what works
+  python print_daily.py --test-printer  print a 10 cm test page
+  python print_daily.py --only weather,iss
 """
 
 from __future__ import annotations
 
 import argparse
-import os
+import logging
+import logging.handlers
 import sys
-from datetime import date
+from datetime import datetime
+from pathlib import Path
 
-# ---- Printer connection (fill these in for your hardware) -------------------
-# python-escpos supports Usb, Network, Serial, File, Dummy. Pick one and
-# replace the constants below.
-PRINTER_KIND = "usb"          # "usb" | "network" | "serial" | "file"
-USB_VENDOR_ID = 0x0416        # TODO: your printer's USB vendor id
-USB_PRODUCT_ID = 0x5011       # TODO: your printer's USB product id
-USB_IN_EP = 0x81              # usually 0x81
-USB_OUT_EP = 0x03             # usually 0x03
-NETWORK_HOST = "192.168.1.50"
-SERIAL_DEV = "/dev/serial0"
-FILE_DEV = "/dev/usb/lp0"
+from zabprint import config, output, report, sections
 
-# ---- Module run order -------------------------------------------------------
-from modules import (
-    global_news,
-    military_news,
-    space_news,
-    weather_ottawa,
-    weather_alerts,
-    emergency_alerts,
-    air_quality,
-    transit_alerts,
-    gas_prices,
-    markets,
-    launches,
-    conjunctions,
-    iss_passes,
-    aurora_kp,
-    earthquakes,
-    astronomy,
-    this_day_history,
-    hacker_news,
-    puzzles,
-)
-
-ORDER = [
-    ("global_news",       global_news),
-    ("military_news",     military_news),
-    ("space_news",        space_news),
-    ("weather_ottawa",    weather_ottawa),
-    ("weather_alerts",    weather_alerts),
-    ("emergency_alerts",  emergency_alerts),
-    ("air_quality",       air_quality),
-    ("transit_alerts",    transit_alerts),
-    ("gas_prices",        gas_prices),
-    ("markets",           markets),
-    ("launches",          launches),
-    ("conjunctions",      conjunctions),
-    ("iss_passes",        iss_passes),
-    ("aurora_kp",         aurora_kp),
-    ("earthquakes",       earthquakes),
-    ("astronomy",         astronomy),
-    ("this_day_history",  this_day_history),
-    ("hacker_news",       hacker_news),
-    ("puzzles",           puzzles),
-]
+OUT = Path(__file__).resolve().parent / "out"
 
 
-def _open_printer(dry_run):
-    if dry_run:
-        from escpos.printer import Dummy
-        return Dummy()
-    if PRINTER_KIND == "usb":
-        from escpos.printer import Usb
-        return Usb(USB_VENDOR_ID, USB_PRODUCT_ID,
-                   in_ep=USB_IN_EP, out_ep=USB_OUT_EP)
-    if PRINTER_KIND == "network":
-        from escpos.printer import Network
-        return Network(NETWORK_HOST)
-    if PRINTER_KIND == "serial":
-        from escpos.printer import Serial
-        return Serial(devfile=SERIAL_DEV)
-    if PRINTER_KIND == "file":
-        from escpos.printer import File
-        return File(FILE_DEV)
-    raise ValueError(f"Unknown PRINTER_KIND: {PRINTER_KIND}")
+def set_up_log():
+    OUT.mkdir(exist_ok=True)
+    log = logging.getLogger("zabprint")
+    log.setLevel(logging.INFO)
+    log.propagate = False
+    log.handlers.clear()
+    to_file = logging.handlers.RotatingFileHandler(
+        OUT / "report.log", maxBytes=200_000, backupCount=1, encoding="utf-8")
+    to_file.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
+    log.addHandler(to_file)
+    return log
 
 
-def _intro(printer):
-    printer.set(align="center", bold=True, double_height=True, double_width=True)
-    printer.text("DAILY REPORT\n")
-    printer.set(align="center", bold=False, double_height=False, double_width=False)
-    printer.text(date.today().strftime("%A, %B %d, %Y") + "\n")
-    printer.text("=" * 48 + "\n\n")
-    printer.set(align="left")
+def check(results) -> int:
+    for r in results:
+        status = "ok  " if r.page else "FAIL"
+        size = f"{r.page.mm:4.0f} mm" if r.page else "       "
+        print(f"{status} {r.name:15}{r.seconds:5.1f}s {size}  {r.error}".rstrip())
+    bad = sum(1 for r in results if r.page is None)
+    print(f"{len(results) - bad} of {len(results)} sections work")
+    return 1 if bad else 0
 
 
-def main(argv=None):
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--dry-run", action="store_true",
-                    help="Write to out/ instead of printing")
-    ap.add_argument("--only", default="",
-                    help="Comma-separated list of module names to run")
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--dry-run", action="store_true",
+                      help="save a picture of the report instead of printing")
+    mode.add_argument("--check", action="store_true",
+                      help="try every section, print nothing")
+    mode.add_argument("--test-printer", action="store_true",
+                      help="print a short test page")
+    ap.add_argument("--only", metavar="NAMES", help="comma-separated sections")
     args = ap.parse_args(argv)
 
-    selected = [s.strip() for s in args.only.split(",") if s.strip()]
-    sections = [(n, m) for n, m in ORDER if not selected or n in selected]
-
-    printer = _open_printer(args.dry_run)
-
+    log = set_up_log()
     try:
-        _intro(printer)
-        for name, mod in sections:
-            try:
-                mod.render(printer)
-            except Exception as e:
-                # Belt-and-suspenders: safe_section already handles this,
-                # but if a module forgot the decorator we still don't crash.
-                printer.text(f"[{name}] crashed in main loop: {e}\n")
-                printer.text("-" * 48 + "\n\n")
-        printer.cut()
-    finally:
-        if args.dry_run:
-            os.makedirs("out", exist_ok=True)
-            stamp = date.today().isoformat()
-            with open(f"out/daily-{stamp}.bin", "wb") as f:
-                f.write(printer.output)
-            text_only = bytes(b for b in printer.output
-                              if 32 <= b < 127 or b in (10, 13))
-            with open(f"out/daily-{stamp}.txt", "wb") as f:
-                f.write(text_only)
-            print(f"wrote out/daily-{stamp}.bin "
-                  f"({len(printer.output)} bytes) and out/daily-{stamp}.txt",
-                  file=sys.stderr)
+        cfg = config.load()
+    except config.ConfigError as e:
+        print(e, file=sys.stderr)
+        return 2
+
+    if args.test_printer:
+        page = report.printer_test_page()
+    else:
+        names = ([n.strip() for n in args.only.split(",") if n.strip()]
+                 if args.only else cfg.sections)
+        unknown = [n for n in names if n not in sections.NAMES]
+        if unknown or not names:
+            print(f"Unknown section: {', '.join(unknown) or '(none given)'}\n"
+                  f"Choose from: {', '.join(sections.NAMES)}", file=sys.stderr)
+            return 2
+        now = datetime.now(cfg.tz)
+        results = report.collect(names, now, cfg)
+        if args.check:
+            return check(results)
+        for r in results:
+            if r.page is None:
+                print(f"left out {r.name}: {r.error}", file=sys.stderr)
+        if all(r.page is None for r in results):
+            print("Every section failed, so nothing was printed.", file=sys.stderr)
+            log.error("every section failed; nothing printed")
+            return 1
+        page = report.assemble(results, now, cfg)
+
+    job = output.to_escpos(page, cfg.printer["image_mode"])
+    if args.dry_run:
+        from zabprint import preview
+        path = OUT / "report.png"
+        preview.decode(job).image().save(path)
+        print(f"{path} ({page.mm:.0f} mm of paper)")
+        return 0
+    try:
+        output.send(job, cfg.printer)
+    except output.PrinterError as e:
+        print(e, file=sys.stderr)
+        log.error("%s", e)
+        return 1
+    log.info("printed %.0f mm", page.mm)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
