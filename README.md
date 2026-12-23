@@ -86,7 +86,7 @@ The puzzle changes daily between these four:
 
 ![Sudoku, word search, maze and cryptogram](docs/puzzles.png)
 
-To add one, create `zabprint/sections/<name>.py` with `TITLE`, `fetch(cfg)` and
+To add a section, create `zabprint/sections/<name>.py` with `TITLE`, `fetch(cfg)` and
 `build(page, data, now, cfg)`, and list it in `zabprint/sections/__init__.py`
 and `config.example.ini`.
 
