@@ -103,6 +103,20 @@ def test_old_data_is_refused_not_printed_as_current():
             built(name, now=NOW + timedelta(days=30))
 
 
+def test_aurora_does_not_call_estimates_measured(monkeypatch):
+    """NOAA fills the rest of today with "estimated" values."""
+    drawn = []
+    real = charts.kp_bars
+    monkeypatch.setattr(charts, "kp_bars", lambda b: drawn.extend(b) or real(b))
+    data = fixture("aurora")
+    text = printed(built("aurora", data)).text
+    observed = [r["kp"] for r in data if r["observed"] == "observed"]
+    assert any(r["observed"] == "estimated" for r in data)
+    assert f"Latest Kp {observed[-1]:.1f}," in text
+    solid = [kp for _, kp, forecast in drawn if not forecast]
+    assert solid == observed[-len(solid):]
+
+
 def test_launch_times_are_only_as_precise_as_the_source():
     t = datetime.fromisoformat("2026-12-23T01:45:00+00:00")
     assert launches.when(t, "MIN", CFG.tz) == "Tue 22 Dec, 20:45"

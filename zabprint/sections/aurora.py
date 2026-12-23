@@ -23,9 +23,11 @@ def build(page, data, now, cfg):
     rows = []
     for r in data:
         t = datetime.fromisoformat(r["time_tag"]).replace(tzinfo=timezone.utc)
-        rows.append((t, float(r["kp"]), r["observed"] == "predicted"))
+        # "estimated" fills in the rest of today, so it's a forecast too.
+        rows.append((t, float(r["kp"]), r["observed"] != "observed"))
     measured = [r for r in rows if not r[2]]
-    ahead = [r for r in rows if r[2] and r[0] < now + timedelta(hours=24)]
+    ahead = [r for r in rows if r[2]
+             and now - timedelta(hours=3) < r[0] < now + timedelta(hours=24)]
     if not measured or not ahead or now - measured[-1][0] > timedelta(hours=12):
         raise net.FeedError("Kp data is out of date")
     kp, peak = measured[-1][1], max(r[1] for r in ahead)

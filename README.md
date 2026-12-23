@@ -1,11 +1,19 @@
 # ZabPrint
 
 Prints a daily report on an 80 mm thermal printer from a Raspberry Pi: weather,
-alerts, news, launches, ISS passes, aurora forecast, a puzzle and more. A full
-report is about 70 cm of paper.
+alerts, news, launches, ISS passes, aurora forecast, a puzzle and more. No
+accounts or keys needed.
 
-Errors never go on the paper. A section that fails is left out and named in one
-line at the bottom; the details go to `out/report.log`.
+![A full report, shown in three columns](docs/report.png)
+
+*A real report from 22 December 2026, cut into three columns to fit here. It
+prints as one strip about 70 cm long.*
+
+- **Errors stay off the paper.** A section that fails is left out and named in
+  one line at the bottom. The details go to `out/report.log`.
+- **Paper is limited.** A report stops at 1 m unless you change the limit.
+- **You can look before you print.** `--dry-run` saves a picture made from the
+  same data the printer would get, which is how the pictures here were made.
 
 ## Set up
 
@@ -38,8 +46,17 @@ Run these in order the first time. Only the last two use paper.
 .venv/bin/python print_daily.py                  # print the report
 ```
 
-`--only weather,iss` limits any of these to some sections. If pictures print as
-garbage or stripes, change `image_mode` in `config.ini`.
+`--only weather,iss` limits any of these to some sections. 
+The test page should look like this:
+
+<img src="docs/test-page.png" alt="Test page: a line of digits, a bold line and a crossed box, all as wide as the paper" width="400">
+
+| If you see | Try |
+|---|---|
+| `can't open usb printer` | Check the cable, and the ID from `lsusb` in `config.ini` |
+| `Access denied` | The udev rule above |
+| Garbage or stripes instead of the box | `image_mode = bitImageRaster` in `config.ini` |
+| "Not available today" on the report | `--check` shows the reason for each section |
 
 To print every morning at 7, run `crontab -e` and add:
 
@@ -65,11 +82,24 @@ To print every morning at 7, run `crontab -e` and add:
 | `on_this_day` | Wikipedia |
 | `astronomy`, `puzzle` | computed on the Pi |
 
-None of them needs an account or key.
+The puzzle changes daily between these four:
+
+![Sudoku, word search, maze and cryptogram](docs/puzzles.png)
 
 To add one, create `zabprint/sections/<name>.py` with `TITLE`, `fetch(cfg)` and
 `build(page, data, now, cfg)`, and list it in `zabprint/sections/__init__.py`
 and `config.example.ini`.
+
+## Upgrading from version 1
+
+Printer settings used to be at the top of `print_daily.py`. Note any you
+changed, update, then put them in `config.ini` and run
+`pip install -r requirements.txt` again. Some sections have new names, which
+matters if you use `--only`; `--check` lists them.
+
+Gas prices, markets, emergency alerts, satellite conjunctions and the mini
+crossword are gone. **Weather alerts don't include Amber or civil emergency
+alerts**, so don't rely on this report for those.
 
 ## Tests
 
